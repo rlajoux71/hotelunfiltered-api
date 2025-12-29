@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+*.log
+analysis.json
+inventory_filtered.csv
+deploy.sh
